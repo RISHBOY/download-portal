@@ -1,0 +1,54 @@
+{
+    "title": "RISHBOY DOWNLOAD HUB",
+    "description": "Your trusted place for downloads and useful content.",
+    "announcement": "Welcome! All available files and text contents are listed below.",
+    "footer": "© 2026 Rishboy Download Hub. All Rights Reserved.",
+
+    "files": [{
+            "name": "Sample Document",
+            "description": "Download the sample document.",
+            "path": "./files/01i.jpg",
+            "category": "Documents",
+            "size": "2 MB",
+            "type": "JPG"
+        },
+        {
+            "name": "Sample Document",
+            "description": "Download the Sample Document.",
+            "path": "./files/02i.jpg",
+            "category": "Document",
+            "size": "15 MB",
+            "type": "JPG"
+        },
+        {
+            "name": "Sample Image",
+            "description": "Download the sample image.",
+            "path": "./files/03i.png",
+            "category": "Images",
+            "size": "1 MB",
+            "type": "PNG"
+        },
+        {
+            "name": "Sample Document",
+            "description": "Download the Sample Document",
+            "path": "./files/04i.png",
+            "category": "Documents",
+            "size": "2 MB",
+            "type": "PNG"
+        }
+    ],
+
+    "texts": [{
+            "title": "Welcome Message",
+            "description": "Copy this welcome message.",
+            "content": "Welcome to Rishboy Download Hub. Thank you for visiting our website.",
+            "category": "General"
+        },
+        {
+            "title": "Useful Information",
+            "description": "Some useful information for clients.",
+            "content": "Thank you for using our download portal.",
+            "category": "Information"
+        }
+    ]
+}
