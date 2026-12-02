@@ -1,0 +1,54 @@
+{
+    "title": "RISHBOY DOWNLOAD HUB",
+    "description": "Your trusted place for downloads and useful content.",
+    "announcement": "Welcome! All available files and text contents are listed below.",
+    "footer": "© 2026 Rishboy Download Hub. All Rights Reserved.",
+
+    "files": [{
+            "name": "Sample PDF Document",
+            "description": "Download the sample PDF document.",
+            "path": "./files/document.pdf",
+            "category": "Documents",
+            "size": "2 MB",
+            "type": "PDF"
+        },
+        {
+            "name": "Sample Software",
+            "description": "Download the sample ZIP package.",
+            "path": "./files/software.zip",
+            "category": "Software",
+            "size": "15 MB",
+            "type": "ZIP"
+        },
+        {
+            "name": "Sample Image",
+            "description": "Download the sample image.",
+            "path": "./files/image.png",
+            "category": "Images",
+            "size": "1 MB",
+            "type": "PNG"
+        },
+        {
+            "name": "Lab 01 PDF",
+            "description": "Download or view Lab 01 PDF.",
+            "path": "./files/cit-26-01-0064_Lab01.pdf",
+            "category": "Documents",
+            "size": "2 MB",
+            "type": "PDF"
+        }
+    ],
+
+    "texts": [{
+            "title": "Welcome Message",
+            "description": "Copy this welcome message.",
+            "content": "Welcome to Rishboy Download Hub. Thank you for visiting our website.",
+            "category": "General"
+        },
+        {
+            "title": "Useful Information",
+            "description": "Some useful information for clients.",
+            "content": "Thank you for using our download portal.",
+            "category": "Information"
+        }
+    ]
+}

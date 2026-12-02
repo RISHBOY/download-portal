@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Download Portal</title>
+    <meta name="description" content="Download files and copy useful text.">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">D</span>
+            <span>Download<span class="accent">Hub</span></span>
+        </div>
+
+        <div class="header-right">
+            <span class="online-dot"></span>
+            <span>ONLINE PORTAL</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-tag">WELCOME TO OUR PORTAL</div>
+
+            <h1 id="siteTitle">Download Portal</h1>
+
+            <p id="siteDescription">
+                Download your files and access useful content.
+            </p>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <strong id="fileCount">0</strong>
+                    <span>AVAILABLE FILES</span>
+                </div>
+
+                <div class="stat">
+                    <strong id="textCount">0</strong>
+                    <span>TEXT CONTENTS</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="notice" id="announcement">
+            Welcome to our download portal!
+        </section>
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="small-label">DOWNLOAD CENTER</span>
+                    <h2>Available Files</h2>
+                </div>
+
+                <span class="section-count" id="visibleCount">
+                    0 FILES
+                </span>
+            </div>
+
+            <div class="filters">
+
+                <input type="search" id="searchInput" placeholder="Search files...">
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                </select>
+
+            </div>
+
+            <div id="fileList" class="file-grid"></div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="small-label">USEFUL CONTENT</span>
+                    <h2>Text Collection</h2>
+                </div>
+            </div>
+
+            <div id="textList" class="text-grid"></div>
+
+        </section>
+
+        <footer>
+            <p id="footerText">
+                © 2026 DownloadHub. All Rights Reserved.
+            </p>
+
+            <span>Powered by GitHub Pages</span>
+        </footer>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
