@@ -7,7 +7,7 @@
     "files": [{
             "name": "Sample Document",
             "description": "Download the sample document.",
-            "path": "./files/01i.jpg",
+            "path": "./files/CCS1304_Lab02.pdf",
             "category": "Documents",
             "size": "2 MB",
             "type": "JPG"
@@ -15,7 +15,7 @@
         {
             "name": "Sample Document",
             "description": "Download the Sample Document.",
-            "path": "./files/02i.jpg",
+            "path": "./files/cit-26-01-0486_lab02.pdf",
             "category": "Document",
             "size": "15 MB",
             "type": "JPG"
@@ -23,7 +23,7 @@
         {
             "name": "Sample Image",
             "description": "Download the sample image.",
-            "path": "./files/03i.png",
+            "path": "./files/photo_2026-12-04_01-28-12.jpg",
             "category": "Images",
             "size": "1 MB",
             "type": "PNG"
